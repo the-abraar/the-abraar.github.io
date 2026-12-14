@@ -13,7 +13,7 @@ You can view the live site here: [blankframe.tech/abraar](https://blankframe.tec
 ## 🚀 Features
 - **Terminal UI**: Bash window styling, `root@host` prompts, and ASCII-inspired elements.
 - **Dynamic Typing**: Custom JS-powered typing effect in the hero section.
-- **Shipped**: three things with links: ThrottleIQ (public beta repo), my Kestra blueprints and plugin fix, and rafatemon.site.
+- **Shipped**: AI agents in production (e-commerce support agent, Tipsoi AI), TRACON, wtfisthiscode, Kestra contributions, ThrottleIQ.
 - **Fully Responsive**: Adapts seamlessly to all screen sizes.
 
 ## 🛠️ Local Development

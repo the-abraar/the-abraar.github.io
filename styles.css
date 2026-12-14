@@ -401,3 +401,12 @@ footer {
 .popup-btn.primary { background: var(--accent-green); border-color: var(--accent-green); color: #000; font-weight: 700; }
 .popup-btn:hover { opacity: 0.85; }
 @keyframes popup-in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+/* Results, stack and project tags */
+.stats { list-style: none; margin: 0.5rem 0 1rem; }
+.stats li { margin-bottom: 0.4rem; }
+.stats li::before { content: '> '; color: var(--text-secondary); }
+.tags { color: var(--text-secondary); font-size: 0.8rem; margin: -0.5rem 0 0.8rem; }
+.project-description { margin-bottom: 0.8rem; }
+.muted { color: var(--text-secondary); font-size: 0.85rem; }
+.pitch { margin-bottom: 1.5rem; }

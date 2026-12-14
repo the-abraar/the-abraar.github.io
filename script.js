@@ -1,7 +1,7 @@
 const typedTextSpan = document.querySelector(".typed-text");
 const cursorSpan = document.querySelector(".cursor");
 
-const textArray = ["Product Engineer at Tipsoi", "Founder, BlankFrame Technologies"];
+const textArray = ["AI engineer, forward deployed", "LLM agents -> production", "Product Engineer, AI @ Tipsoi", "Founder, BlankFrame Technologies"];
 const typingDelay = 100;
 const erasingDelay = 50;
 const newTextDelay = 2000;

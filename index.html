@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abraar Masud Nafiz - Product Engineer</title>
-  <meta name="description" content="Abraar Masud Nafiz, Product Engineer at Tipsoi in Dhaka and founder of BlankFrame Technologies: what he has shipped, and how to reach him.">
+  <title>Abraar Masud Nafiz - AI Engineer, Forward Deployed</title>
+  <meta name="description" content="Abraar Masud Nafiz: AI engineer in Dhaka who builds LLM agents with customers and takes them to production. Product Engineer at Tipsoi, founder of BlankFrame Technologies.">
   <link rel="stylesheet" href="./styles.css">
   <link rel="icon" type="image/png" href="./assets/logo.png">
 </head>
@@ -16,10 +16,11 @@
       <a href="#" class="logo">
         <span class="logo-prompt">abraar@root:</span><span class="logo-dir">~</span>$ 
       </a>
-      <button class="hamburger">☰</button>
+      <button class="hamburger" aria-label="Menu">☰</button>
       <ul class="nav-links">
         <li><a href="#about">./about.sh</a></li>
         <li><a href="#projects">./shipped.sh</a></li>
+        <li><a href="#experience">./log.sh</a></li>
         <li><a href="#contact">./contact.sh</a></li>
       </ul>
     </div>
@@ -42,8 +43,16 @@
           <p class="role-text">
              <span class="typing-container"><span class="typed-text"></span><span class="cursor">&nbsp;</span></span>
           </p>
+          <p class="pitch">I sit with the customer, find the problem behind the request, and ship the LLM agent that solves it to production.</p>
+          <p class="mono"><span class="accent-green">abraar@root</span>:<span class="accent-blue">~</span>$ tail -n 3 results.log</p>
+          <ul class="stats mono">
+            <li><span class="accent-green">70%+</span> of support queries resolved by an agent I built, no human needed</li>
+            <li><span class="accent-green">5 &rarr; 2</span> people on that client's support team</li>
+            <li><span class="accent-green">2 weeks</span> to build and ship Tipsoi's in-app AI chatbot, alone</li>
+          </ul>
           <div class="cta-buttons">
             <a href="#projects" class="btn btn-primary">ls ./shipped</a>
+            <a href="https://abraar.dev.cv/pdf" class="btn btn-outline" target="_blank" rel="noopener">cat cv.pdf</a>
             <a href="#contact" class="btn btn-outline">ping me</a>
           </div>
         </div>
@@ -58,12 +67,22 @@
         <h2><span class="logo-prompt">root@host:</span><span class="logo-dir">~/about</span>$ cat README.md</h2>
         <div class="terminal-panel">
           <p>
-            <span class="accent-green">Product Engineer</span> at Inovace Technologies (Tipsoi) in Dhaka since March 2026, where I own the Tipsoi AI experience from product vision to delivery.
-            Before that, AI/ML engineering intern at Samsung R&amp;D Institute Bangladesh (2025). B.Sc. in Software Engineering, SUST (2026).
+            <span class="accent-green">AI engineer, forward deployed.</span> I build LLM agents with the customer in the room: discovery call, architecture, tool definitions, evals, deployment, and the fixes after real users arrive.
           </p>
           <p>
-            Outside work I run <a href="https://www.blankframe.tech" target="_blank" rel="noopener" class="accent-blue">BlankFrame Technologies</a>, where I build ThrottleIQ.
+            Product Engineer at Inovace Technologies (Tipsoi, a multi-tenant HR and attendance SaaS) since March 2026, where I own the AI experience end to end and run requirement calls with clients in the UK, Australia and Mauritius.
+            Before that: AI/ML engineering intern at Samsung R&amp;D Institute Bangladesh, and 2.5 years leading ML projects in a research group at SUST (B.Sc. Software Engineering, 2026).
           </p>
+          <p>
+            I also run <a href="https://www.blankframe.tech" target="_blank" rel="noopener" class="accent-blue">BlankFrame Technologies</a>, where I scope, build and deploy products for clients and for myself.
+          </p>
+          <p class="mono"><span class="accent-green">$</span> cat stack.txt</p>
+          <ul class="stats mono">
+            <li><span class="accent-purple">agents:</span> tool calling, multi-agent orchestration, PydanticAI, RAG, MCP, evals, Claude, Gemini</li>
+            <li><span class="accent-purple">backend:</span> Python, TypeScript/Node, FastAPI, PostgreSQL, Supabase, Firebase, WebSockets</li>
+            <li><span class="accent-purple">ship:</span> Docker, AWS, GCP, Vercel, GitHub Actions, test gates</li>
+            <li><span class="accent-purple">apps:</span> Flutter, Next.js, Swift</li>
+          </ul>
         </div>
       </div>
       <div class="about-image ascii-art mono">
@@ -75,35 +94,116 @@
   <!-- Shipped Section -->
   <section class="projects section" id="projects">
     <div class="container">
-      <h2><span class="logo-prompt">root@host:</span><span class="logo-dir">~/shipped</span>$ ls</h2>
+      <h2><span class="logo-prompt">root@host:</span><span class="logo-dir">~/shipped</span>$ ls -t</h2>
       <div class="projects-grid">
 
         <div class="project-card terminal-panel">
-          <h3>ThrottleIQ (public beta)</h3>
+          <h3>E-commerce support agent (in production)</h3>
+          <p class="tags mono">python · pydanticai · rag · tool calling · mcp</p>
           <div class="project-description mono">
-            Offline-first motorcycle app for Bangladesh, built in Flutter: ride recording, maintenance by the kilometre, rider places and group rides, in English and বাংলা. Beta releases are tagged on GitHub and tested through a Google Play testing track. No public store listing yet.
+            Multi-agent customer-support system for a large Bangladeshi e-commerce site, built freelance. I owned all of it: the architecture, how work splits between agents, the tools, RAG over the product database, live product and order lookups, MCP into the store's systems, and deployment.
+            It resolves <span class="accent-green">70%+ of queries without a human</span>; the support team went from 5 people to 2 who handle the overflow.
           </div>
-          <a href="https://github.com/blankframe-tech/ThrottleIQ" target="_blank" rel="noopener" class="accent-green">>> View the repo</a>
+          <span class="muted mono">Client code is private.</span>
         </div>
 
         <div class="project-card terminal-panel">
-          <h3>Kestra: Firestore blueprints and a plugin fix</h3>
+          <h3>Tipsoi AI: in-app chatbot and support assistant</h3>
+          <p class="tags mono">claude code · botpress · flutter · mcp · docker</p>
           <div class="project-description mono">
-            Two merged blueprints, live on kestra.io: nightly Firestore snapshots committed to Git, and an AI review of Firestore config changes with Slack alerts to owners. Plus a merged plugin-gcp fix that adds the document ID to Firestore Query rows, released in v2.16.3.
+            Built Tipsoi's live in-app AI chatbot alone and wired it into the Flutter app in 2 weeks.
+            Then a support assistant over a bilingual (English/বাংলা) knowledge base that cites its sources and files a ticket when it can't help. One core, three surfaces: an MCP server, a Gemini-compatible proxy with key auth and rate limiting (teams on google-genai switch by changing a base URL), and a Q&amp;A API.
+            The design call: it holds <span class="accent-green">no customer HR data</span>, so a bad prompt can't leak one tenant's records into another's.
           </div>
-          <a href="https://kestra.io/blueprints/firestore-collection-git-snapshot" target="_blank" rel="noopener" class="accent-green">>> Snapshot blueprint</a><br>
+          <span class="muted mono">Employer code is private.</span>
+        </div>
+
+        <div class="project-card terminal-panel">
+          <h3>TRACON: mission control for AI coding agents</h3>
+          <p class="tags mono">typescript · node · websockets · open source · macOS beta</p>
+          <div class="project-description mono">
+            Real-time monitor for fleets of Claude Code agents. A local engine streams every session over WebSockets to a radar-style deck, plus a phone inbox where agents' questions and permission prompts wait for a human. Public beta, installs with Homebrew.
+          </div>
+          <a href="https://github.com/the-abraar/TRACON" target="_blank" rel="noopener" class="accent-green">>> View the repo</a>
+        </div>
+
+        <div class="project-card terminal-panel">
+          <h3>wtfisthiscode: explain any repo</h3>
+          <p class="tags mono">vs code extension · mcp · claude · 269 tests</p>
+          <div class="project-description mono">
+            Repo, file and symbol explanations and repo-aware chat, backed by an MCP code-graph server and Claude. Written from my own PRD, covered by 251 unit and 18 end-to-end tests.
+          </div>
+          <a href="https://github.com/the-abraar/wtfisthiscode" target="_blank" rel="noopener" class="accent-green">>> View the repo</a>
+        </div>
+
+        <div class="project-card terminal-panel">
+          <h3>Kestra: AI change review, merged upstream</h3>
+          <p class="tags mono">open source · workflow orchestration · gcp</p>
+          <div class="project-description mono">
+            Two merged blueprints, live on kestra.io: an AI review of Firestore config changes that alerts owners on Slack, and nightly Firestore snapshots committed to Git. Plus a merged plugin-gcp fix that adds the document ID to Firestore Query rows, released in v2.16.3.
+          </div>
           <a href="https://kestra.io/blueprints/firestore-snapshot-ai-change-review" target="_blank" rel="noopener" class="accent-green">>> AI review blueprint</a><br>
+          <a href="https://kestra.io/blueprints/firestore-collection-git-snapshot" target="_blank" rel="noopener" class="accent-green">>> Snapshot blueprint</a><br>
           <a href="https://github.com/kestra-io/plugin-gcp/releases/tag/v2.16.3" target="_blank" rel="noopener" class="accent-green">>> plugin-gcp v2.16.3</a>
         </div>
 
         <div class="project-card terminal-panel">
-          <h3>rafatemon.site</h3>
+          <h3>ThrottleIQ (public beta)</h3>
+          <p class="tags mono">flutter · sqlite + firestore sync · 2,100+ tests</p>
           <div class="project-description mono">
-            Portfolio site I built for Rafat Emon, a film and video editor. Live on his own domain.
+            Offline-first motorcycle ride tracker for Bangladesh, in English and বাংলা: background GPS, 20 Hz motion sensing and custom hardware feeding bike data. 50+ monthly testers, 1,500+ real rides, 2,100+ automated tests.
           </div>
-          <a href="https://rafatemon.site/" target="_blank" rel="noopener" class="accent-green">>> Visit the site</a>
+          <a href="https://github.com/blankframe-tech/ThrottleIQ" target="_blank" rel="noopener" class="accent-green">>> View the repo</a>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2><span class="logo-prompt">root@host:</span><span class="logo-dir">~</span>$ cat career.log</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <p class="timeline-date">Mar 2026 - now</p>
+          <div class="timeline-content">
+            <h3>Product Engineer, Inovace Technologies (Tipsoi)</h3>
+            <ul>
+              <li>Joined as Jr Product Manager, promoted to Product Engineer after 4 months.</li>
+              <li>Own the Tipsoi AI experience: chatbot, support assistant, MCP server.</li>
+              <li>Turn client calls (UK, Australia, Mauritius) into PRDs and lead technical planning.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <p class="timeline-date">Jul 2026 - now</p>
+          <div class="timeline-content">
+            <h3>Founder, BlankFrame Technologies</h3>
+            <ul>
+              <li>Scope, architect, build and deploy client products end to end, e.g. <a href="https://bdmotocross.com" target="_blank" rel="noopener">bdmotocross.com</a> and its Next.js/Supabase member portal, and a live Flutter + Firebase app for a dental clinic.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <p class="timeline-date">Mar 2025 - Sep 2025</p>
+          <div class="timeline-content">
+            <h3>AI/ML Engineering Intern, Samsung R&amp;D Institute Bangladesh</h3>
+            <ul>
+              <li>Prototyped an approach the team adopted as its primary focus.</li>
+              <li>Built data-collection pipelines that cut the AI/ML team's manual research effort by 70%.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <p class="timeline-date">Jun 2022 - Dec 2024</p>
+          <div class="timeline-content">
+            <h3>AI/ML Project Coordinator, SUST research group</h3>
+            <ul>
+              <li>Led teams across the ML lifecycle; took 5+ prototypes to production. Thesis: Pathshala.ai, a small language model built from scratch that tutors offline on a Raspberry Pi.</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -116,6 +216,7 @@
         <div class="contact-info mono text-left">
           <p><span class="accent-green">EMAIL:</span> <a href="mailto:the.abraar.rar@gmail.com" class="accent-blue">the.abraar.rar@gmail.com</a></p>
           <p><span class="accent-green">PHONE:</span> +880 1327 045005</p>
+          <p><span class="accent-green">CV:</span> <a href="https://abraar.dev.cv/pdf" target="_blank" rel="noopener" class="accent-blue">abraar.dev.cv/pdf</a></p>
           <p><span class="accent-green">LOCATION:</span> Dhaka, Bangladesh</p>
           <p><span class="accent-green">LINKEDIN:</span> <a href="https://linkedin.com/in/abraar3" target="_blank" rel="noopener" class="accent-blue">linkedin.com/in/abraar3</a></p>
           <p><span class="accent-green">GITHUB:</span> <a href="https://github.com/the-abraar" target="_blank" rel="noopener" class="accent-blue">github.com/the-abraar</a></p>
